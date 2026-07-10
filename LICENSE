@@ -1,24 +1,114 @@
-This is free and unencumbered software released into the public domain.
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Renovación Integral | Pintura, Impermeabilización y Acabados</title>
+    <style>
+        /* Estilos Generales */
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Arial, sans-serif; }
+        body { background-color: #f4f6f9; color: #333; line-height: 1.6; }
+        .container { width: 90%; max-width: 1100px; margin: auto; }
+        
+        /* Encabezado */
+        header { background: #0d3b66; color: white; padding: 15px 0; position: sticky; top: 0; z-index: 1000; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+        .nav-flex { display: flex; justify-content: space-between; align-items: center; }
+        .logo { font-size: 22px; font-weight: bold; color: #f4d35e; }
+        .zona-tag { background: #e76f51; padding: 5px 12px; border-radius: 20px; font-size: 14px; font-weight: bold; }
 
-Anyone is free to copy, modify, publish, use, compile, sell, or
-distribute this software, either in source code form or as a compiled
-binary, for any purpose, commercial or non-commercial, and by any
-means.
+        /* Sección Principal (Hero) */
+        .hero { background: linear-gradient(rgba(13, 59, 102, 0.85), rgba(13, 59, 102, 0.85)), url('https://unsplash.com') no-repeat center center/cover; color: white; padding: 80px 0; text-align: center; }
+        .hero h1 { font-size: 38px; margin-bottom: 15px; color: #f4d35e; }
+        .hero p { font-size: 18px; margin-bottom: 30px; max-width: 700px; margin-left: auto; margin-right: auto; }
+        
+        /* Botón de WhatsApp */
+        .btn-whatsapp { display: inline-flex; align-items: center; background: #25d366; color: white; text-decoration: none; padding: 15px 30px; font-size: 18px; font-weight: bold; border-radius: 50px; box-shadow: 0 4px 10px rgba(37,211,102,0.4); transition: 0.3s; }
+        .btn-whatsapp:hover { background: #20ba5a; transform: translateY(-3px); }
 
-In jurisdictions that recognize copyright laws, the author or authors
-of this software dedicate any and all copyright interest in the
-software to the public domain. We make this dedication for the benefit
-of the public at large and to the detriment of our heirs and
-successors. We intend this dedication to be an overt act of
-relinquishment in perpetuity of all present and future rights to this
-software under copyright law.
+        /* Sección de Servicios */
+        .servicios { padding: 60px 0; }
+        .section-title { text-align: center; font-size: 28px; margin-bottom: 40px; color: #0d3b66; position: relative; }
+        .section-title::after { content: ''; display: block; width: 60px; height: 4px; background: #f4d35e; margin: 10px auto 0 auto; }
+        .grid-servicios { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 25px; }
+        .card { background: white; padding: 25px; border-radius: 10px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); border-top: 5px solid #0d3b66; text-align: center; transition: 0.3s; }
+        .card:hover { transform: translateY(-5px); }
+        .card h3 { margin-bottom: 12px; color: #0d3b66; }
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
-EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
-MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
-IN NO EVENT SHALL THE AUTHORS BE LIABLE FOR ANY CLAIM, DAMAGES OR
-OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE,
-ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR
-OTHER DEALINGS IN THE SOFTWARE.
+        /* Beneficios */
+        .beneficios { background: #eaeff2; padding: 5px 0; text-align: center; border-radius: 10px; margin-bottom: 40px;}
+        .beneficios-list { display: flex; flex-wrap: wrap; justify-content: space-around; list-style: none; padding: 20px 0; }
+        .beneficios-list li { margin: 10px; font-weight: bold; color: #333; }
 
-For more information, please refer to <https://unlicense.org>
+        /* Pie de página */
+        footer { background: #222; color: #bbb; text-align: center; padding: 30px 0; font-size: 14px; }
+        footer p { margin-bottom: 10px; }
+        footer a { color: #f4d35e; text-decoration: none; }
+    </style>
+</head>
+<body>
+
+    <!-- Menú Superior -->
+    <header>
+        <div class="container nav-flex">
+            <div class="logo">🛠️ Renovación Integral</div>
+            <div class="zona-tag">📍 CDMX y EdoMex</div>
+        </div>
+    </header>
+
+    <!-- Presentación Principal -->
+    <section class="hero">
+        <div class="container">
+            <h1>Expertos en Pintura, Impermeabilización y Acabados</h1>
+            <p>Protegemos y embellecemos tu patrimonio con acabados finos de alta durabilidad. Cotizaciones sin costo a domicilio.</p>
+            <a href="https://wa.me" class="btn-whatsapp" target="_blank">
+                💬 Cotizar por WhatsApp al 923 289 3036
+            </a>
+        </div>
+    </section>
+
+    <!-- Catálogo de Servicios -->
+    <section class="servicios">
+        <div class="container">
+            <h2 class="section-title">Nuestros Servicios Profesionales</h2>
+            <div class="grid-servicios">
+                <div class="card">
+                    <h3>🎨 Pintura General</h3>
+                    <p>Aplicación experta en interiores, fachadas, casas, oficinas y locales comerciales.</p>
+                </div>
+                <div class="card">
+                    <h3>💧 Impermeabilización</h3>
+                    <p>Eliminación definitiva de goteras y humedad con garantía por escrito.</p>
+                </div>
+                <div class="card">
+                    <h3>🧱 Pastas Texturizadas</h3>
+                    <p>Diseño de muros modernos, estuco, texturas personalizadas y alisado de paredes.</p>
+                </div>
+                <div class="card">
+                    <h3>✨ Acabados Finos</h3>
+                    <p>Detalles estéticos de alta calidad para remodelaciones y espacios residenciales.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Garantías -->
+    <section class="container">
+        <div class="beneficios">
+            <ul class="beneficios-list">
+                <li>✅ Cotización 100% Gratis</li>
+                <li>✅ Materiales de Primera Calidad</li>
+                <li>✅ Trabajo Limpio y Garantizado</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Pie de Página -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Renovación Integral. Todos los derechos reservados.</p>
+            <p>Atención directa en Ciudad de México y Estado de México | Tel: <a href="https://wa.me">923 289 3036</a></p>
+        </div>
+    </footer>
+
+</body>
+</html>
